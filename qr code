@@ -1,0 +1,9 @@
+import qrcode
+
+link = input("Link dao: ")
+
+qr = qrcode.make(link)
+
+qr.save("my_qr.png")
+
+print("QR code toiri hoyeche! my_qr.png file check koro.")
